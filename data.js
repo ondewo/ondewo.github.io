@@ -229,6 +229,7 @@ const ondewo = {
         csharp: 'https://github.com/ondewo/ondewo-csi-client-csharp',
       },
       versions: [
+        { number: '5.10.0', link: 'ondewo-csi-api/5.10.0/' },
         { number: '5.9.0', link: 'ondewo-csi-api/5.9.0/' },
         { number: '5.6.2', link: 'ondewo-csi-api/5.6.2/' },
         { number: '5.6.0', link: 'ondewo-csi-api/5.6.0/' },
