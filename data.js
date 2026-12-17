@@ -185,6 +185,7 @@ const ondewo = {
         csharp: 'https://github.com/ondewo/ondewo-vtsi-client-csharp',
       },
       versions: [
+        { number: '9.8.0', link: 'ondewo-vtsi-api/9.8.0/' },
         { number: '9.7.0', link: 'ondewo-vtsi-api/9.7.0/' },
         { number: '9.6.1', link: 'ondewo-vtsi-api/9.6.1/' },
         { number: '9.5.0', link: 'ondewo-vtsi-api/9.5.0/' },
